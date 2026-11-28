@@ -1,0 +1,6 @@
+function,mean,max
+Sphere,0.0,0
+Rosenbrock,0.0,0
+Rastrigin,0.03333333333333333,1
+Ackley,40.63333333333333,493
+Griewank,0.0,0
