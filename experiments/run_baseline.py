@@ -52,7 +52,7 @@ for idx, label, fname in [(0, "Best fitness (median of 30 runs)", "convergence.p
                           (1, "Normalised diversity (median)", "diversity.png")]:
     fig, axes = plt.subplots(2, 3, figsize=(11, 6.4))
     for ax, name in zip(axes.flat, FUNCTIONS):
-        for shifted, ls, color in zip((False, True), styles, ("#2a78d6", "#eb6834")):
+        for shifted, ls, color in zip((False, True), styles, ("#000000", "#808080")):
             ax.plot(np.arange(1, ITERS + 1), curves[(name, shifted)][idx], ls, color=color, lw=2,
                     label="shifted" if shifted else "original")
         ax.set_yscale("log"); ax.set_title(name); ax.set_xlabel("Iteration"); ax.grid(alpha=0.25)
