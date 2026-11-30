@@ -8,13 +8,14 @@ def dominates(a, b):
 
 
 def nondominated_ranks(F):
+    dom = (F[:, None] <= F[None]).all(2) & (F[:, None] < F[None]).any(2)   # dom[i, j]: i dominates j
     ranks = np.full(len(F), -1)
-    left = np.arange(len(F))
+    count = dom.sum(0)
     r = 0
-    while left.size:
-        front = np.array([i for i in left if not any(dominates(F[j], F[i]) for j in left)])
+    while (ranks < 0).any():
+        front = np.where((ranks < 0) & (count == 0))[0]
         ranks[front] = r
-        left = np.setdiff1d(left, front)
+        count = count - dom[front].sum(0)
         r += 1
     return ranks
 
