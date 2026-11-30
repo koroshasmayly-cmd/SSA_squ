@@ -1,0 +1,7 @@
+problem,median_t95_tv,median_t95_base,p_raw,p_holm,supported
+SVM-Breast,3.0,3.0,1.0,1.0,0
+SVM-Wine,4.5,4.5,1.0,1.0,0
+SVM-Digits,5.5,5.5,0.31731050786291415,1.0,0
+DT-Breast,1.0,1.0,1.0,1.0,0
+DT-Wine,7.5,7.5,0.10880943004054568,0.6528565802432741,0
+DT-Digits,6.0,6.0,0.31731050786291415,1.0,0
